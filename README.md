@@ -1,10 +1,22 @@
-# Namizna aplikacija [Kviz]
+# Namizna aplikacija – Kviz 🖥️
 
-## 📋Opis
-Dobili smo navodilo, naj ustvarimo kviz. Izbrali smo si lahko katero koli temo, navodila so nam pa bila podana. Ustvaril sem kviz kjer si si na začetku izbral temo in začel z reševanjem. Uporabljal sem **Apache NetBeans** (IDE okolje). Za celoten projekt sem porabil približno **6 ur**.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Apache NetBeans](https://img.shields.io/badge/Apache%20NetBeans-1B6AC6?style=flat&logo=apachenetbeanside&logoColor=white)
+![Swing](https://img.shields.io/badge/Java%20Swing-007396?style=flat&logo=java&logoColor=white)
 
-## 💡Kaj sem se naučil
-Spoznal sem kako deluje program **Apache NetBeans**. Poleg tega sem se nekaj stvari naučil tudi s strani programiranja, ker moraš tudi sprogramirat, če želiš, da potem vse skupaj deluje. Zdaj vem kako delujejo **frami**, **labeli**, **radio buttoni**,...
+## 📋 Opis projekta
+Pri šolski nalogi smo imeli nalogo izdelati namizno aplikacijo v obliki kviza, pri čemer smo si temo lahko izbrali sami. Zasnoval sem kviz, kjer uporabnik najprej izbere želeno kategorijo, nato pa začne z reševanjem vprašanj (z merjenjem časa in naključnim vrstnim redom vprašanj). 
 
-## 🪗Ena zabavna stvar o meni
-Znam igrati diatonično harmoniko.
+Aplikacijo sem razvil v okolju **Apache NetBeans**, za celoten projekt pa sem porabil približno **6 ur**.
+
+---
+
+## 💡 Kaj sem se naučil
+* **Delo v IDE okolju:** spoznal sem strukturo projekta in gradnjo grafičnega vmesnika (GUI) v programu **Apache NetBeans**.
+* **Programiranje logike:** utrdil sem znanje Jave, saj je bilo treba povezati grafične elemente s kodo v ozadju, da kviz deluje brez napak.
+* **UI komponente:** naučil sem se uporabljati in povezovati elemente, kot so **JFrame** (okna), **JLabel** (besedila) in **JRadioButton** (izbirni gumbi).
+
+---
+
+## 🪗 Zanimivost o meni
+Poleg programiranja in računalništva v prostem času igram **diatonično harmoniko**.
